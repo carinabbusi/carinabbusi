@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Carina
 
-<!--
-**carinabbusi/carinabbusi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst based in Dublin. I turn operational data into decisions. Before moving into data, I was a maintenance planner at Ambev (Brazil) for two packaging lines that produced about 80% of the plant's volume: I turned SAP data into KPIs, led a stop-data analysis and cut motor repair spend by 94%.
 
-Here are some ideas to get you started:
+## Skills
+SQL · Power BI · Python · Excel · SAP · Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+- Technologist degree in Systems Analysis and Development, PUCRS (Brazil, online): graduating 2026
+- BA (Hons) in Business, Holmes Institute, Dublin: starting 2027
+
+## Projects
+- **Fitto**: personal measurements API for online shops (FastAPI, PostgreSQL, deployed)
+- **Tips Splitter**: fair tips split API with CI/CD, Docker and Terraform
+- **Souvenir shop sales analysis** (in progress): SQL and Power BI
+
+## Contact
+LinkedIn: linkedin.com/in/carina-busi
